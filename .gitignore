@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+data/models/
+data/tessdata/
+data/documents/*
+!data/documents/stars.pdf
+!data/documents/thermodynamics.pdf
+data/indexes/
+*.npz
+*.tmp
+*.log
